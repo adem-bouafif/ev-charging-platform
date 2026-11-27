@@ -1,0 +1,36 @@
+# ── Laravel ───────────────────────────────────────────────────────────────────
+laravel-app/vendor/
+laravel-app/.env
+laravel-app/storage/logs/*.log
+laravel-app/storage/framework/cache/
+laravel-app/storage/framework/sessions/
+laravel-app/storage/framework/views/
+laravel-app/bootstrap/cache/*.php
+laravel-app/public/hot
+laravel-app/public/storage
+
+# ── Node.js / OCPP server ─────────────────────────────────────────────────────
+ocpp-server/node_modules/
+ocpp-server/.env
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── Docker volumes ────────────────────────────────────────────────────────────
+pgdata/

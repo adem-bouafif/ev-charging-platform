@@ -1,0 +1,21 @@
+{
+  "name": "ocpp-server",
+  "version": "1.0.0",
+  "description": "Serveur OCPP (1.6J) - gestion des connexions WebSocket avec les bornes de recharge",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": ["ocpp", "ev-charging", "websocket"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ws": "^8.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
